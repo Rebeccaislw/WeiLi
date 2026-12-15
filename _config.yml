@@ -11,7 +11,8 @@ locale                   : "en-US"
 title                    : "Wei Li/Homepage"
 title_separator          : "-"
 name                     : &name "Wei Li"
-description              : &description "personal description"
+description              : &description "Wei Li (李薇) is a Ph.D. candidate in Economics at the School of Business and Economics, Vrije Universiteit Amsterdam (VU Amsterdam, 阿姆斯特丹自由大学), researching the water-energy-food (WEF) nexus, environmental and agricultural economics. 2026-2027 job market candidate."
+seo_site_title           : "Wei Li (李薇) · Vrije Universiteit Amsterdam" # used in browser/search titles only
 url                      : "https://rebeccaislw.github.io"
 baseurl                  : "/WeiLi"
 repository               : "rebeccaislw/WeiLi"
@@ -130,9 +131,18 @@ og_image                 :  # Open Graph/Twitter default site image
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
+  type                   : Person
+  name                   : "Wei Li"
+  alternate_name         : "李薇"
+  job_title              : "Ph.D. Candidate in Economics"
+  affiliation            : "Vrije Universiteit Amsterdam"
+  affiliation_url        : "https://vu.nl/en"
+  alumni_of:
+    - "Renmin University of China"
+    - "Northwest A&F University"
+  links: # Profiles about you elsewhere; add Google Scholar / VU research portal here
+    - "https://orcid.org/0009-0006-4556-6253"
+    - "https://www.linkedin.com/in/wei-li-50313b33b"
 
 
 # Analytics
@@ -148,6 +158,7 @@ include:
   - _pages
   - files
 exclude:
+  - markdown_generator
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
