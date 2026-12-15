@@ -1,4 +1,6 @@
 ---
+seo_title: "Wei Li (李薇) - Economics PhD Candidate, Vrije Universiteit Amsterdam"
+description: "Personal homepage of Wei Li (李薇), Ph.D. candidate in Economics at Vrije Universiteit Amsterdam (VU Amsterdam, 阿姆斯特丹自由大学). Research on the water-energy-food (WEF) nexus, environmental and agricultural economics. 2026-2027 job market candidate."
 layout: archive
 permalink: /
 title: "About Me"

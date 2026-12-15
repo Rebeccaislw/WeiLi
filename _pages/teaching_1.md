@@ -1,4 +1,6 @@
 ---
+seo_title: "Teaching"
+description: "Teaching and supervision experience of Wei Li (李薇), Ph.D. candidate in Economics at Vrije Universiteit Amsterdam."
 layout: single
 permalink: /teaching/
 title: " "

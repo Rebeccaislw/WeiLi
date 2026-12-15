@@ -1,4 +1,6 @@
 ---
+seo_title: "Publications"
+description: "Publications and working papers by Wei Li (李薇), Vrije Universiteit Amsterdam, on the water-energy-food (WEF) nexus and environmental and agricultural economics."
 layout: single
 permalink: /publications/
 title: " "
